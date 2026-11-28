@@ -1,104 +1,90 @@
-# Aula 07 — Exercícios Resolvidos: Condicionais e Repetições
+# Aula 07 — Exercícios de Python para Data Science
 
 **Aluno:** Carlos Alexandre Duarte Pereira  
 **Curso:** Data Science & Big Data Aplicados na Indústria  
 **Disciplina:** Python para Data Science  
-**Professor:** Me. Daniel Vieira  
-**Data:** 14/11/2026  
+**Professor:** Me. Daniel Vieira
 
-Esta pasta reúne a resolução completa dos exercícios práticos apresentados no PDF oficial [Aula 02 - Python para Data Science.pdf](Aula%2002%20-%20Python%20para%20Data%20Science.pdf).
+Resoluções dos exercícios do [PDF da aula](Aula%2002%20-%20Python%20para%20Data%20Science.pdf), revisadas em 28/11/2026.
 
-O material está organizado em **cadernos Jupyter (.ipynb)** individuais e consolidados, além de **programas autônomos (.py)** localizados na pasta `programas/`. Todos os arquivos já contêm as saídas da execução registradas.
+O PDF contém dois blocos: **15 exercícios de condicionais e operadores lógicos**, nas páginas 26 a 34, e **5 exercícios de estrutura de repetição**, numerados novamente de 1 a 5, na página 42.
 
----
+Os scripts e notebooks usam soluções simples, com variáveis, entrada pelo teclado, condicionais e laços.
 
-## 🗂️ Estrutura dos Arquivos
+## Organização
 
 ```text
 Aula07/
-├── Aula 02 - Python para Data Science.pdf     # Material didático original
-├── Exercicio01_Aula07.ipynb a Exercicio20_Aula07.ipynb # 20 cadernos individuais
-├── Exercicios_Condicionais_Aula07.ipynb       # Caderno consolidado do Bloco 1 (Ex 01 a 15)
-├── Exercicios_Repeticao_Aula07.ipynb          # Caderno consolidado do Bloco 2 (Ex 16 a 20)
-├── requirements.txt                          # Dependências de execução
-├── README.md                                 # Esta documentação
-└── programas/                                # Scripts Python (.py) para execução em terminal
-    ├── ex01_maior_numero.py
-    ├── ex02_crescimento_producao.py
-    ├── ex03_precos_carros.py
-    ├── ex04_menor_preco.py
-    ├── ex05_combustiveis.py
-    ├── ex06_vendas_imoveis.py
-    ├── ex07_calculadora.py
-    ├── ex08_desconto_loja.py
-    ├── ex09_consumo_maquinas.py
-    ├── ex10_desempenho_vendedores.py
-    ├── ex11_sensor_temperatura.py
-    ├── ex12_temp_vibracao.py
-    ├── ex13_login_senha.py
-    ├── ex14_compra_vip.py
-    ├── ex15_ambiente_industrial.py
-    ├── ex16_while_1_a_100.py
-    ├── ex17_tabuada_for.py
-    ├── ex18_soma_10_numeros.py
-    ├── ex19_media_notas.py
-    └── ex20_temperatura_maquinas.py
+├── Aula 02 - Python para Data Science.pdf
+├── README.md
+├── REVISAO_PROGRAMAS.txt
+├── REVISAO_NOTEBOOKS.txt
+└── Exercicios_Aula02_Python_Data_Science/
+    ├── condicionais/                 # 15 scripts .py
+    ├── repeticao/                    # 5 scripts .py
+    └── notebooks/
+        ├── condicionais/             # 15 notebooks individuais (01 a 15)
+        └── repeticao/                # 5 notebooks individuais (01 a 05)
 ```
 
----
+## Condicionais — exercícios 1 a 15
 
-## 📋 Inventário Completo de Exercícios
+| Nº no PDF | Exercício | Notebook | Script | Página |
+| :---: | :--- | :--- | :--- | :---: |
+| 01 | Maior entre dois números | [Abrir notebook](Exercicios_Aula02_Python_Data_Science/notebooks/condicionais/Exercicio01_Aula07.ipynb) | [Abrir script](Exercicios_Aula02_Python_Data_Science/condicionais/ex01_maior_numero.py) | 26 |
+| 02 | Percentual de crescimento da produção | [Abrir notebook](Exercicios_Aula02_Python_Data_Science/notebooks/condicionais/Exercicio02_Aula07.ipynb) | [Abrir script](Exercicios_Aula02_Python_Data_Science/condicionais/ex02_crescimento_producao.py) | 26 |
+| 03 | Preços médios de modelo automotivo por 3 anos | [Abrir notebook](Exercicios_Aula02_Python_Data_Science/notebooks/condicionais/Exercicio03_Aula07.ipynb) | [Abrir script](Exercicios_Aula02_Python_Data_Science/condicionais/ex03_precos_carros.py) | 26 |
+| 04 | Menor preço entre três produtos | [Abrir notebook](Exercicios_Aula02_Python_Data_Science/notebooks/condicionais/Exercicio04_Aula07.ipynb) | [Abrir script](Exercicios_Aula02_Python_Data_Science/condicionais/ex04_menor_preco.py) | 26 |
+| 05 | Cálculo de abastecimento e descontos em combustíveis | [Abrir notebook](Exercicios_Aula02_Python_Data_Science/notebooks/condicionais/Exercicio05_Aula07.ipynb) | [Abrir script](Exercicios_Aula02_Python_Data_Science/condicionais/ex05_combustiveis.py) | 27 |
+| 06 | Variação de vendas imobiliárias e diretrizes de gestão | [Abrir notebook](Exercicios_Aula02_Python_Data_Science/notebooks/condicionais/Exercicio06_Aula07.ipynb) | [Abrir script](Exercicios_Aula02_Python_Data_Science/condicionais/ex06_vendas_imoveis.py) | 28 |
+| 07 | Calculadora aritmética com tratamento de divisão por zero | [Abrir notebook](Exercicios_Aula02_Python_Data_Science/notebooks/condicionais/Exercicio07_Aula07.ipynb) | [Abrir script](Exercicios_Aula02_Python_Data_Science/condicionais/ex07_calculadora.py) | 29 |
+| 08 | Descontos progressivos por faixa de valor de compra | [Abrir notebook](Exercicios_Aula02_Python_Data_Science/notebooks/condicionais/Exercicio08_Aula07.ipynb) | [Abrir script](Exercicios_Aula02_Python_Data_Science/condicionais/ex08_desconto_loja.py) | 30 |
+| 09 | Consumo energético e classificação de máquinas industriais | [Abrir notebook](Exercicios_Aula02_Python_Data_Science/notebooks/condicionais/Exercicio09_Aula07.ipynb) | [Abrir script](Exercicios_Aula02_Python_Data_Science/condicionais/ex09_consumo_maquinas.py) | 31 |
+| 10 | Avaliação de desempenho de vendas com validação de metas | [Abrir notebook](Exercicios_Aula02_Python_Data_Science/notebooks/condicionais/Exercicio10_Aula07.ipynb) | [Abrir script](Exercicios_Aula02_Python_Data_Science/condicionais/ex10_desempenho_vendedores.py) | 32 |
+| 11 | Monitoramento térmico de máquinas e alerta crítico | [Abrir notebook](Exercicios_Aula02_Python_Data_Science/notebooks/condicionais/Exercicio11_Aula07.ipynb) | [Abrir script](Exercicios_Aula02_Python_Data_Science/condicionais/ex11_sensor_temperatura.py) | 33 |
+| 12 | Alerta preditivo de temperatura ou vibração (Operador OR) | [Abrir notebook](Exercicios_Aula02_Python_Data_Science/notebooks/condicionais/Exercicio12_Aula07.ipynb) | [Abrir script](Exercicios_Aula02_Python_Data_Science/condicionais/ex12_temp_vibracao.py) | 34 |
+| 13 | Controle de acesso e autenticação de usuários (Operador AND) | [Abrir notebook](Exercicios_Aula02_Python_Data_Science/notebooks/condicionais/Exercicio13_Aula07.ipynb) | [Abrir script](Exercicios_Aula02_Python_Data_Science/condicionais/ex13_login_senha.py) | 34 |
+| 14 | Desconto comercial para compra expressiva ou cliente VIP (Operador OR) | [Abrir notebook](Exercicios_Aula02_Python_Data_Science/notebooks/condicionais/Exercicio14_Aula07.ipynb) | [Abrir script](Exercicios_Aula02_Python_Data_Science/condicionais/ex14_compra_vip.py) | 34 |
+| 15 | Monitoramento de temperatura e umidade crítica (Operador AND) | [Abrir notebook](Exercicios_Aula02_Python_Data_Science/notebooks/condicionais/Exercicio15_Aula07.ipynb) | [Abrir script](Exercicios_Aula02_Python_Data_Science/condicionais/ex15_ambiente_industrial.py) | 34 |
 
-### Bloco 1: Estruturas Condicionais e Operadores Lógicos (Páginas 26 a 34)
 
-| Nº | Título | Notebook Individual | Script Python | Pág. PDF | Tema Principal |
-| :---: | :--- | :--- | :--- | :---: | :--- |
-| **01** | Maior entre dois números | [Exercicio01_Aula07.ipynb](Exercicio01_Aula07.ipynb) | [ex01_maior_numero.py](programas/ex01_maior_numero.py) | 26 | Comparação `if/elif/else` |
-| **02** | Crescimento da produção | [Exercicio02_Aula07.ipynb](Exercicio02_Aula07.ipynb) | [ex02_crescimento_producao.py](programas/ex02_crescimento_producao.py) | 26 | Avaliação de variação percentual |
-| **03** | Preços médios de carros (3 anos) | [Exercicio03_Aula07.ipynb](Exercicio03_Aula07.ipynb) | [ex03_precos_carros.py](programas/ex03_precos_carros.py) | 26 | Máximo e mínimo em séries |
-| **04** | Menor preço entre três produtos | [Exercicio04_Aula07.ipynb](Exercicio04_Aula07.ipynb) | [ex04_menor_preco.py](programas/ex04_menor_preco.py) | 26 | Tomada de decisão de compras |
-| **05** | Desconto em combustíveis | [Exercicio05_Aula07.ipynb](Exercicio05_Aula07.ipynb) | [ex05_combustiveis.py](programas/ex05_combustiveis.py) | 27 | Condicionais aninhadas por tipo/litros |
-| **06** | Vendas anuais de imóveis | [Exercicio06_Aula07.ipynb](Exercicio06_Aula07.ipynb) | [ex06_vendas_imoveis.py](programas/ex06_vendas_imoveis.py) | 28 | Diretrizes de gestão por faixas |
-| **07** | Calculadora matemática | [Exercicio07_Aula07.ipynb](Exercicio07_Aula07.ipynb) | [ex07_calculadora.py](programas/ex07_calculadora.py) | 29 | Operadores e prevenção de divisão por zero |
-| **08** | Descontos progressivos na loja | [Exercicio08_Aula07.ipynb](Exercicio08_Aula07.ipynb) | [ex08_desconto_loja.py](programas/ex08_desconto_loja.py) | 30 | Faixas progressivas de compras |
-| **09** | Consumo energético de máquinas | [Exercicio09_Aula07.ipynb](Exercicio09_Aula07.ipynb) | [ex09_consumo_maquinas.py](programas/ex09_consumo_maquinas.py) | 31 | Potência x Horas (kWh) |
-| **10** | Avaliação de meta de vendedores | [Exercicio10_Aula07.ipynb](Exercicio10_Aula07.ipynb) | [ex10_desempenho_vendedores.py](programas/ex10_desempenho_vendedores.py) | 32 | Metas e validação de dados |
-| **11** | Sensor de temperatura de máquinas | [Exercicio11_Aula07.ipynb](Exercicio11_Aula07.ipynb) | [ex11_sensor_temperatura.py](programas/ex11_sensor_temperatura.py) | 33 | Faixas térmicas e alerta crítico |
-| **12** | Monitoramento de Temp ou Vibração | [Exercicio12_Aula07.ipynb](Exercicio12_Aula07.ipynb) | [ex12_temp_vibracao.py](programas/ex12_temp_vibracao.py) | 34 | Operador lógico `or` |
-| **13** | Autenticação de usuário e senha | [Exercicio13_Aula07.ipynb](Exercicio13_Aula07.ipynb) | [ex13_login_senha.py](programas/ex13_login_senha.py) | 34 | Operador lógico `and` |
-| **14** | Desconto para compra ou cliente VIP | [Exercicio14_Aula07.ipynb](Exercicio14_Aula07.ipynb) | [ex14_compra_vip.py](programas/ex14_compra_vip.py) | 34 | Operador lógico `or` |
-| **15** | Monitoramento de Temp e Umidade | [Exercicio15_Aula07.ipynb](Exercicio15_Aula07.ipynb) | [ex15_ambiente_industrial.py](programas/ex15_ambiente_industrial.py) | 34 | Operador lógico `and` |
+## Estrutura de repetição — exercícios 1 a 5
 
-Caderno consolidado do Bloco 1: **[Exercicios_Condicionais_Aula07.ipynb](Exercicios_Condicionais_Aula07.ipynb)**
+| Nº no PDF | Exercício | Notebook | Script | Página |
+| :---: | :--- | :--- | :--- | :---: |
+| 01 | Contagem sequencial de 1 a 100 com estrutura while | [Abrir notebook](Exercicios_Aula02_Python_Data_Science/notebooks/repeticao/Exercicio01_Aula07.ipynb) | [Abrir script](Exercicios_Aula02_Python_Data_Science/repeticao/ex01_while_1_a_100.py) | 42 |
+| 02 | Tabuada interativa de 1 a 10 com laço for | [Abrir notebook](Exercicios_Aula02_Python_Data_Science/notebooks/repeticao/Exercicio02_Aula07.ipynb) | [Abrir script](Exercicios_Aula02_Python_Data_Science/repeticao/ex02_tabuada_for.py) | 42 |
+| 03 | Acumulador numérico e somatório de 10 valores | [Abrir notebook](Exercicios_Aula02_Python_Data_Science/notebooks/repeticao/Exercicio03_Aula07.ipynb) | [Abrir script](Exercicios_Aula02_Python_Data_Science/repeticao/ex03_soma_10_numeros.py) | 42 |
+| 04 | Cálculo da média da turma com repetição e notas de alunos | [Abrir notebook](Exercicios_Aula02_Python_Data_Science/notebooks/repeticao/Exercicio04_Aula07.ipynb) | [Abrir script](Exercicios_Aula02_Python_Data_Science/repeticao/ex04_media_notas.py) | 42 |
+| 05 | Inspeção térmica de 10 máquinas: contagem em alerta e média | [Abrir notebook](Exercicios_Aula02_Python_Data_Science/notebooks/repeticao/Exercicio05_Aula07.ipynb) | [Abrir script](Exercicios_Aula02_Python_Data_Science/repeticao/ex05_temperatura_maquinas.py) | 42 |
 
----
 
-### Bloco 2: Estruturas de Repetição (Página 42)
+## Como executar os notebooks
 
-| Nº | Título | Notebook Individual | Script Python | Pág. PDF | Tema Principal |
-| :---: | :--- | :--- | :--- | :---: | :--- |
-| **16** | Contagem de 1 a 100 | [Exercicio16_Aula07.ipynb](Exercicio16_Aula07.ipynb) | [ex16_while_1_a_100.py](programas/ex16_while_1_a_100.py) | 42 | Laço `while` e incremento |
-| **17** | Tabuada de 1 a 10 | [Exercicio17_Aula07.ipynb](Exercicio17_Aula07.ipynb) | [ex17_tabuada_for.py](programas/ex17_tabuada_for.py) | 42 | Laço `for` com `range(1, 11)` |
-| **18** | Soma de 10 números | [Exercicio18_Aula07.ipynb](Exercicio18_Aula07.ipynb) | [ex18_soma_10_numeros.py](programas/ex18_soma_10_numeros.py) | 42 | Acumulador e somatório |
-| **19** | Média das notas de 5 alunos | [Exercicio19_Aula07.ipynb](Exercicio19_Aula07.ipynb) | [ex19_media_notas.py](programas/ex19_media_notas.py) | 42 | Coleta em loop e média |
-| **20** | Inspeção térmica de 10 máquinas | [Exercicio20_Aula07.ipynb](Exercicio20_Aula07.ipynb) | [ex20_temperatura_maquinas.py](programas/ex20_temperatura_maquinas.py) | 42 | Contador de alertas e média térmica |
+1. Abra um notebook no Jupyter ou no VS Code com as extensões Python e Jupyter.
+2. Selecione um kernel Python 3.
+3. Execute a célula de código e digite os valores solicitados. Use ponto para decimais (exemplo: `12.5`).
+4. Responda às solicitações de entrada exibidas pelo notebook.
 
-Caderno consolidado do Bloco 2: **[Exercicios_Repeticao_Aula07.ipynb](Exercicios_Repeticao_Aula07.ipynb)**
+Cada exercício contém enunciado, explicação curta, código e exemplo de execução. Os exemplos são demonstrações em texto. As células de código estão sem saídas antigas e prontas para execução com seus dados.
 
----
+## Como executar os scripts
 
-## 💻 Instruções de Execução
+Na pasta Aula07:
 
-### No VS Code / Antigravity IDE:
-1. Abra qualquer um dos cadernos `.ipynb`.
-2. Certifique-se de que o interpretador Python selecionado no topo direito possui as bibliotecas básicas instaladas (`Python 3.13` ou seu ambiente virtual).
-3. Clique em **Run All** para re-executar todas as células em ordem.
-
-### No Terminal PowerShell:
-Para executar qualquer exercício de forma autônoma pelo terminal:
 ```powershell
-cd Aula07
-python programas/ex01_maior_numero.py
-python programas/ex05_combustiveis.py
-python programas/ex20_temperatura_maquinas.py
+python Exercicios_Aula02_Python_Data_Science/condicionais/ex01_maior_numero.py
+python Exercicios_Aula02_Python_Data_Science/repeticao/ex01_while_1_a_100.py
 ```
+
+Os exercícios não importam bibliotecas externas. Entradas numéricas pressupõem números válidos.
+
+## Revisão
+
+Os 20 notebooks individuais estão organizados por bloco. A versão atual contém os cadernos individuais. Os antigos exercícios 16 a 20 passaram a ser os exercícios 1 a 5 de repetição, conforme o PDF.
+
+Na revisão anterior foram aprovadas 108 verificações de execução do código dos notebooks, com entradas controladas, incluindo limites de faixas e execução sequencial dos consolidados então existentes. Esta verificação foi feita por Python, sem abrir uma sessão Jupyter.
+
+No exercício 6 de condicionais, o PDF sobrepõe o limite de 2% em duas faixas. Nesta solução, 2% corresponde à pequena bonificação.
+
+Detalhes: [revisão dos programas](REVISAO_PROGRAMAS.txt) e [revisão dos notebooks](REVISAO_NOTEBOOKS.txt).

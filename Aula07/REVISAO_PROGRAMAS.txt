@@ -1,0 +1,82 @@
+REVISÃO DOS PROGRAMAS - 28/11/2026
+
+Referência: Aula 02 - Python para Data Science.pdf, páginas 26 a 34 e 42.
+Escopo: os 20 arquivos .py da pasta Exercicios_Aula02_Python_Data_Science.
+
+Conclusão da análise
+As fórmulas e as faixas de classificação estavam, em geral, corretas.
+Entretanto, 19 exercícios pediam informações ao usuário e utilizavam dados
+fixos de demonstração. Até o modo chamado de interativo do exercício 1
+usava valores simulados. Isso não atendia integralmente aos enunciados.
+O exercício 1 de repetição já gerava a sequência correta, mas foi simplificado para
+mostrar os números diretamente dentro do while.
+
+As soluções foram reescritas com input, print, variáveis, if/elif/else,
+for e while, evitando funções, dicionários e relatórios desnecessários
+para estas atividades introdutórias. Os cabeçalhos e enunciados foram
+preservados. As tabelas das páginas 30, 32 e 33 foram conferidas visualmente.
+
+Resumo por exercício
+
+CONDICIONAIS - exercícios 1 a 15 (páginas 26 a 34)
+01 - Leitura de dois números, comparação e tratamento de igualdade.
+02 - Leitura do percentual; crescimento, decrescimento ou estabilidade.
+03 - Leitura de três preços e comparação para obter maior e menor valor.
+04 - Leitura dos três preços; mostra todos os produtos empatados no menor.
+05 - Leitura de litros e combustível; mantidos os preços e descontos do PDF.
+     Incluída rejeição de litros negativos e de combustível inválido.
+06 - Leitura das vendas de 2022 e 2023 e cálculo da variação percentual.
+     Não calcula quando a base de 2022 é zero; rejeita vendas negativas.
+     O PDF sobrepõe as faixas em 2%. Foi adotado: acima de 20%, bonificação;
+     de 2% a 20%, pequena bonificação; de -10% até menos de 2%, incentivo;
+     abaixo de -10%, corte de gastos. Assim, cada valor tem uma classificação.
+07 - Leitura dos números e operação; mantém erro para divisão por zero
+     e informa operação inválida.
+08 - Leitura do nome e compra; descontos de 0%, 5%, 10% e 15%, conforme PDF.
+09 - Leitura de máquina, potência e horas; consumo = potência x horas;
+     classificação em menos de 100, de 100 até menos de 300 e 300 ou mais.
+10 - Leitura de vendedor, meta e vendas; validações exigidas preservadas;
+     faixas de 80%, 100% e 120% conferidas.
+11 - Leitura da máquina e temperatura; 80 graus ainda é alerta de aquecimento;
+     somente acima de 80 apresenta a mensagem crítica exigida.
+12 - Leitura da temperatura e também da vibração, necessária para avaliar OR.
+     Alerta apenas se temperatura > 80 ou vibração > 15.
+13 - Leitura de usuário e senha; AND exige admin e 1234 simultaneamente.
+14 - Leitura de compra e resposta VIP (S/N); desconto de 10% para compra
+     acima de 500 ou cliente VIP. Exatamente 500 sem VIP não tem desconto.
+15 - Leitura de temperatura e umidade; alerta apenas com temperatura > 35
+     e umidade < 30 simultaneamente. Retirada a afirmação de ambiente normal
+     quando apenas uma condição estiver fora do limite.
+
+ESTRUTURA DE REPETIÇÃO - exercícios 1 a 5 (página 42)
+01 - Impressão de 1 a 100 diretamente com while.
+02 - Leitura de um número e tabuada de 1 a 10 com for.
+03 - Leitura de exatamente 10 números e soma com acumulador.
+04 - Leitura de exatamente 5 notas e média da turma; removidas classificações
+     de aprovação que o enunciado não solicitava.
+05 - Leitura de exatamente 10 temperaturas, contagem de valores > 80
+     e média das 10 máquinas.
+
+Verificação realizada
+92 cenários de execução aprovados, distribuídos entre todos os programas.
+Incluídos empates, números negativos nas comparações, limites dos descontos,
+limites das classificações, divisões por zero, base de vendas zero, dados
+inválidos tratados nos scripts, combinações de AND/OR e quantidade de leituras.
+A sequência do exercício 1 de repetição foi comparada integralmente com os números de
+1 a 100 e as tabuadas foram verificadas em suas dez linhas.
+
+Como executar
+Exemplo: python Exercicios_Aula02_Python_Data_Science/condicionais/ex01_maior_numero.py
+Digite os dados solicitados. Use ponto em números decimais (exemplo: 12.5).
+As entradas numéricas pressupõem números válidos; letras ou vírgulas em
+campos numéricos não possuem tratamento adicional nesta versão introdutória.
+
+Os notebooks foram revisados posteriormente, conforme REVISAO_NOTEBOOKS.txt.
+A alteração preexistente no exercício 04 se limitava ao contador de execução
+e à versão do interpretador nos metadados; a identificação do aluno foi mantida.
+
+Organização conforme a numeração do PDF
+Exercicios_Aula02_Python_Data_Science/condicionais: exercícios 01 a 15.
+Exercicios_Aula02_Python_Data_Science/repeticao: exercícios 01 a 05 (anteriormente chamados 16 a 20).
+Os notebooks também foram separados por bloco e renumerados conforme o PDF.
+Localização: Exercicios_Aula02_Python_Data_Science/notebooks/.
