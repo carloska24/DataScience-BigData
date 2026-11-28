@@ -1,22 +1,41 @@
 ![Data Science e Big Data na Indústria](assets/banner.jpg)
 
-# Data Science & Big Data
+# Estudos de Data Science & Big Data
 
-Materiais de **Data Science e Big Data na Indústria** e **Python para Data Science**. O repositório reúne aulas em PDF, notebooks de referência do professor, exercícios resolvidos e um estudo aplicado de falhas em equipamentos industriais.
+Materiais, exemplos e exercícios de **Data Science e Big Data na Indústria** e **Python para Data Science**, organizados por disciplina e pela numeração dos PDFs. Aluno: **Carlos Alexandre Duarte Pereira**.
 
-[Materiais e exercícios](#materiais-e-exercicios) · [Projeto de manutenção industrial](#projeto-de-manutencao-industrial) · [Como executar](#como-executar)
+## Comece por aqui
 
-<a id="materiais-e-exercicios"></a>
-## Materiais e exercícios
+1. Escolha a disciplina na tabela abaixo.
+2. Leia o PDF da aula e consulte os exemplos do professor.
+3. Resolva os exercícios e compare com os notebooks ou scripts da mesma aula.
+4. Use o [projeto de manutenção industrial](Projeto/README.md) para estudar a aplicação integrada dos conteúdos.
 
-Os [PDFs de Data Science e Big Data na Indústria](PDFS%20AULAS/) cobrem as aulas 01 a 05. Os [notebooks do professor](Codigos%20do%20Professor/) incluem exemplos das aulas 03 e 05.
-
-| Aula | Conteúdo | Arquivos |
+| Disciplina | Materiais disponíveis | Guia |
 | --- | --- | --- |
-| [Aula 02](Aula02/) | Pandas e análise exploratória de dados de produção, energia, transporte, vendas e manutenção | [Notebook completo](Aula02/Aula02_Todos_os_Exemplos_Completo.ipynb) · [Exercícios resolvidos](Aula02/Exercicios%20Aula02/Carlos_Pereira_Exercicios_Aula_02.ipynb) · [Dados](Aula02/dados/) |
-| [Aula 03](Aula03/) | Análise de consumo energético | [Notebook completo](Aula03/Aula03_Todos_os_Exemplos_Completo.ipynb) · [Entrega para Colab](Aula03/Entrega%20Colab%20Aula03/Carlos_Pereira_Aula03_Exercicios_Resolvidos_Colab.ipynb) · [Dados](Aula03/consumo_energetico_alunos.csv) |
-| [Aula 05](Aula05/) | K-Means, padronização de variáveis e método do cotovelo | [Agrupamento de viagens](Aula05/Exercicio01_Aula05.ipynb) · [Agrupamento de máquinas](Aula05/Exercicio02_Aula05.ipynb) |
-| [Aula 06](Aula06/) | Aula 01 de **Python para Data Science**, com notebooks e scripts Python | [PDF](Aula06/Aula%2001%20-%20Python%20para%20Data%20Science.pdf) · [Temperatura de máquina](Aula06/Exercicio01_Aula06.ipynb) · [Vendas](Aula06/Exercicio02_Aula06.ipynb) · [Preços de ações](Aula06/Exercicio03_Aula06.ipynb) |
+| Data Science e Big Data na Indústria | PDFs das aulas 01 a 05; exemplos e exercícios das aulas 02, 03 e 05 | [Abrir disciplina](Data_Science_e_Big_Data_na_Industria/README.md) |
+| Python para Data Science | Aula01: análise e gráficos; Aula02: condicionais e repetição; Aula03: material de referência | [Abrir disciplina](Materia%20Python%20para%20Data%20Science/README.md) |
+
+## Estrutura do repositório
+
+```text
+DataScience-BigData/
+├── Data_Science_e_Big_Data_na_Industria/
+│   ├── PDFS AULAS/          # Aulas 01 a 05
+│   ├── Aula02/              # Pandas e análise exploratória
+│   ├── Aula03/              # Consumo energético
+│   └── Aula05/              # Agrupamento com K-Means
+├── Materia Python para Data Science/
+│   ├── Aula01/              # Anteriormente Aula06
+│   ├── Aula02/              # Anteriormente Aula07
+│   └── Aula03/              # PDF e guia de Git/VS Code
+├── Projeto/                 # Manutenção industrial
+├── doc/                     # Execução, organização e bases de dados
+├── assets/                  # Imagens compartilhadas
+└── requirements.txt         # Dependências gerais
+```
+
+A numeração reinicia em cada disciplina. A antiga **Aula06 corresponde à Aula01 de Python** e a antiga **Aula07 corresponde à Aula02 de Python**. Os exercícios da Aula02 de Python estão separados em **15 de condicionais** e **5 de repetição**, com a numeração do PDF em cada bloco.
 
 <a id="projeto-de-manutencao-industrial"></a>
 ## Projeto de manutenção industrial
@@ -43,33 +62,37 @@ O K-Means identificou três perfis. O grupo com maiores médias de horas de oper
 | Conclusões e recomendações | [Relatório em Markdown](Projeto/entregas/Etapa_6_Relatorio_Final.md) · [Relatório em notebook](Projeto/entregas/Etapa_6_Relatorio_Final.ipynb) |
 | Apresentação | [Slides em PowerPoint](Projeto/entregas/Apresentacao_Manutencao_Industrial.pptx) · [Guia de estudo](Projeto/entregas/GUIA_ESTUDO.md) · [Roteiro](Projeto/entregas/Roteiro_Apresentacao.md) |
 
+
 <a id="como-executar"></a>
 ## Como executar
 
-### Aulas no Windows
-
-Clone o repositório ou abra sua cópia local. A partir da raiz, crie um ambiente virtual e instale as dependências gerais.
+Na raiz do repositório, prepare um ambiente para os notebooks:
 
 ```powershell
 python -m venv .venv
 .venv/Scripts/python.exe -m pip install -r requirements.txt
 ```
 
-No VS Code, abra o notebook e selecione `.venv/Scripts/python.exe` no seletor de kernel. Para usar o JupyterLab no navegador, instale-o com `.venv/Scripts/python.exe -m pip install jupyterlab` e inicie-o com `.venv/Scripts/python.exe -m jupyter lab`. Execute as células em ordem.
+No VS Code, abra o notebook e selecione esse ambiente como kernel. Consulte o [guia de execução](doc/COMO_EXECUTAR.md) para os diretórios de trabalho e entradas de dados.
 
-| Material | Diretório de trabalho e dados |
+| Material | Orientação |
 | --- | --- |
-| Aula 02 | Use `Aula02/` como diretório de trabalho e mantenha os CSVs em `dados/`. No Colab, envie os CSVs para `dados/` ou para a pasta atual. [Instruções da Aula 02](Aula02/LEIA-ME_Aula02.md) |
-| Aula 03 | Use `Aula03/` como diretório de trabalho para o notebook completo. A versão de entrega para Colab contém os dados nas células. [Instruções da Aula 03](Aula03/README.md) |
-| Aulas 05 e 06 | Os dados já estão incorporados nos notebooks. A Aula 06 também tem instruções para executar os scripts pelo terminal. [Instruções da Aula 05](Aula05/README.md) · [Instruções da Aula 06](Aula06/README.md) |
+| Data Science — Aula02 | Abra o notebook na pasta da aula e mantenha os CSVs em `dados/`. [Guia](Data_Science_e_Big_Data_na_Industria/Aula02/LEIA-ME_Aula02.md) |
+| Data Science — Aula03 | Use a pasta da aula como diretório de trabalho; a entrega Colab contém a base incorporada. [Guia](Data_Science_e_Big_Data_na_Industria/Aula03/README.md) |
+| Data Science — Aula05 | Dados incorporados aos notebooks. [Guia](Data_Science_e_Big_Data_na_Industria/Aula05/README.md) |
+| Python — Aula01 | Três exercícios com gráficos, notebooks e scripts. [Guia](Materia%20Python%20para%20Data%20Science/Aula01/README.md) |
+| Python — Aula02 | Os programas recebem dados pelo teclado; use ponto nos decimais. [Guia](Materia%20Python%20para%20Data%20Science/Aula02/README.md) |
+| Projeto | Ambiente próprio com as dependências de `Projeto/requirements.txt`. [Guia](Projeto/README.md) |
 
-### Projeto de manutenção industrial
+Ambientes virtuais locais não são enviados ao GitHub. Se um ambiente estava dentro de uma pasta movida, recrie-o no novo caminho antes de utilizá-lo.
 
-Use as [dependências do projeto](Projeto/requirements.txt) em um ambiente próprio e abra o notebook com `Projeto/` como diretório de trabalho. A execução local documentada usou **PySpark 4.0.1 e Java 21 no Windows**. No Colab, execute a célula de preparação do ambiente. O notebook tenta baixar o CSV do enunciado e também aceita o arquivo enviado para a pasta de trabalho. [Instruções do projeto](Projeto/README.md)
+## Guias de apoio
 
-Para consultar as bases de entrada de cada notebook, veja o [inventário dos dados](doc/BASES_DE_DADOS.md).
+- [Organização e correspondência entre nomes antigos e atuais](doc/ORGANIZACAO.md)
+- [Bases de dados e resultados](doc/BASES_DE_DADOS.md)
+- [Como executar](doc/COMO_EXECUTAR.md)
 
 ## Autoria
 
-- **Aluno** · Carlos Alexandre Duarte Pereira ([carloska24](https://github.com/carloska24))
-- **Professor do projeto** · Prof. Me. Daniel Vieira
+- **Aluno:** Carlos Alexandre Duarte Pereira ([carloska24](https://github.com/carloska24))
+- **Professor:** Prof. Me. Daniel Vieira

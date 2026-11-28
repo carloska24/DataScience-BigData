@@ -1,27 +1,27 @@
-# Organização do repositório
+# Organização dos estudos
 
-## Onde guardar cada tipo de arquivo
+Reorganização de 28/11/2026: as aulas seguem a disciplina e a numeração do PDF.
 
-| Tipo | Local |
-| :--- | :--- |
-| PDFs originais das aulas | `PDFS AULAS/` |
-| Notebooks de referência do professor | `Codigos do Professor/` |
-| Exemplos e exercícios | Pasta da respectiva aula |
-| Bases dos exemplos da Aula 02 | `Aula02/dados/` |
-| Base do notebook completo da Aula 03 | `Aula03/consumo_energetico_alunos.csv` |
-| Comprovante da Aula 05 | `Aula05/entregas/` |
-| Projeto aplicado | `Projeto/`, com dados, resultados, documentação e entregas próprios |
-| Orientações gerais | `doc/` |
+| Local anterior | Local atual |
+| --- | --- |
+| Aula02, Aula03 e Aula05 da raiz | Data_Science_e_Big_Data_na_Industria/Aula02, Aula03 e Aula05 |
+| PDFS AULAS | Data_Science_e_Big_Data_na_Industria/PDFS AULAS |
+| Codigos do Professor | Removida, conforme solicitação do aluno |
+| Aula06 | Materia Python para Data Science/Aula01 |
+| Aula07 | Materia Python para Data Science/Aula02 |
+| Materia Python para Data Science/A03 | Materia Python para Data Science/Aula03 |
 
-## Alterações de 31/10/2026
+## Onde guardar novos materiais
 
-1. O notebook completo da Aula 02 foi movido para `Aula02/`, ao lado da pasta `dados/`. Nenhuma célula foi alterada nessa organização.
-2. Foram removidas oito cópias redundantes dos CSVs da Aula 02 e uma cópia idêntica do guia da aula.
-3. Foi removida uma cópia redundante do CSV da Aula 03. O notebook de entrega utiliza a base incorporada.
-4. Os PDFs repetidos em `Aula02/Docs/` e `Aula03/Docs/` foram removidos; os originais idênticos permanecem em `PDFS AULAS/`.
-5. `Aula05DSBDparte1.ipynb` saiu de `PDFS AULAS/` e foi para `Codigos do Professor/`.
-6. O comprovante da Aula 05 foi colocado em `Aula05/entregas/`.
+- Use a pasta da disciplina e depois AulaNN, conforme o PDF.
+- Guarde notebooks e scripts com nomes que identifiquem a aula correta.
+- Na Aula02 de Python, mantenha os blocos condicionais (1 a 15) e repeticao (1 a 5) separados.
+- Mantenha bases de dados perto dos notebooks que dependem delas.
+- Reserve Projeto/ para o trabalho aplicado e doc/ para orientações compartilhadas.
+- Ambientes .venv, caches e arquivos temporários permanecem ignorados pelo Git.
 
-Foram removidas 12 cópias idênticas, totalizando aproximadamente 9,08 MiB. Os arquivos originais necessários, as saídas dos notebooks e os ambientes Python foram preservados. A pasta temporária ignorada em `PDFS AULAS/tmp/` contém scripts e rascunhos próprios; ela não foi apagada nesta organização.
+Os PDFs, CSVs, imagens e entregas foram preservados. Os nomes antigos de Python foram corrigidos nos notebooks e cabeçalhos, sem refazer as soluções nesta reorganização. As pastas locais ignoradas foram movidas junto com as respectivas aulas. Recrie ambientes virtuais após a mudança de caminho.
 
-Ao abrir um notebook, use a pasta indicada no guia da respectiva aula como diretório de trabalho. Não mova os CSVs necessários sem ajustar os caminhos de leitura.
+[Índice de estudos](../README.md) · [Disciplina de Python](../Materia%20Python%20para%20Data%20Science/README.md) · [Disciplina de Data Science](../Data_Science_e_Big_Data_na_Industria/README.md)
+
+A pasta antiga Aula07 pode permanecer vazia no disco enquanto estiver aberta como workspace no Windows. Ela não contém materiais e não é enviada ao GitHub.
