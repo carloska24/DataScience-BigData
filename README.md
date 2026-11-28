@@ -16,7 +16,7 @@ Materiais, exemplos e exercícios de **Data Science e Big Data na Indústria** e
 | Disciplina | Materiais disponíveis | Guia |
 | --- | --- | --- |
 | Data Science e Big Data na Indústria | PDFs das aulas 01 a 05; exemplos e exercícios das aulas 02, 03 e 05 | [Abrir disciplina](Data_Science_e_Big_Data_na_Industria/README.md) |
-| Python para Data Science | Aula01: análise e gráficos; Aula02: condicionais e repetição; Aula03: material de referência | [Abrir disciplina](Materia%20Python%20para%20Data%20Science/README.md) |
+| Python para Data Science | Aula01: análise e gráficos; Aula02: condicionais e repetição; Aula03: estruturas de dados e funções (28 exemplos) | [Abrir disciplina](Materia%20Python%20para%20Data%20Science/README.md) |
 
 Na disciplina de Python, estude na ordem **Aula01 → Aula02 → Aula03**. Para Data Science e Big Data na Indústria, acompanhe os **PDFs 01 a 05** e use as resoluções disponíveis nas aulas 02, 03 e 05.
 
@@ -32,7 +32,7 @@ DataScience-BigData/
 ├── Materia Python para Data Science/
 │   ├── Aula01/              # Análise de dados e gráficos
 │   ├── Aula02/              # Condicionais e repetição
-│   └── Aula03/              # PDF e guia de Git/VS Code
+│   └── Aula03/              # Estruturas de dados e funções
 ├── Projeto/                 # Manutenção industrial
 ├── doc/                     # Execução, organização e bases de dados
 ├── assets/                  # Imagens compartilhadas
