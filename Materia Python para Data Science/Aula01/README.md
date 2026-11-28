@@ -1,10 +1,10 @@
 # Aula01 — Python para Data Science
 
-**Aluno:** Carlos Alexandre Duarte Pereira
+- **Aluno:** Carlos Alexandre Duarte Pereira
 
-**Disciplina:** Python para Data Science
+- **Disciplina:** Python para Data Science
 
-**Professor:** Me. Daniel Vieira
+- **Professor:** Me. Daniel Vieira
 
 Esta pasta reúne os exercícios da **Aula01 de Python para Data Science**, conforme o PDF original. Anteriormente, ela estava identificada como Aula06 na raiz do repositório.
 

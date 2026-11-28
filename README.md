@@ -4,10 +4,12 @@
 
 Materiais, exemplos e exercícios de **Data Science e Big Data na Indústria** e **Python para Data Science**, organizados por disciplina e pela numeração dos PDFs. Aluno: **Carlos Alexandre Duarte Pereira**.
 
+[Disciplinas e sequência de estudo](#comece-por-aqui) · [Projeto aplicado](#projeto-de-manutencao-industrial) · [Como executar](#como-executar) · [Guias de apoio](#guias-de-apoio)
+
 ## Comece por aqui
 
 1. Escolha a disciplina na tabela abaixo.
-2. Leia o PDF da aula e consulte os exemplos do professor.
+2. Leia o PDF da aula e consulte os exemplos disponíveis na pasta correspondente.
 3. Resolva os exercícios e compare com os notebooks ou scripts da mesma aula.
 4. Use o [projeto de manutenção industrial](Projeto/README.md) para estudar a aplicação integrada dos conteúdos.
 
@@ -15,6 +17,8 @@ Materiais, exemplos e exercícios de **Data Science e Big Data na Indústria** e
 | --- | --- | --- |
 | Data Science e Big Data na Indústria | PDFs das aulas 01 a 05; exemplos e exercícios das aulas 02, 03 e 05 | [Abrir disciplina](Data_Science_e_Big_Data_na_Industria/README.md) |
 | Python para Data Science | Aula01: análise e gráficos; Aula02: condicionais e repetição; Aula03: material de referência | [Abrir disciplina](Materia%20Python%20para%20Data%20Science/README.md) |
+
+Na disciplina de Python, estude na ordem **Aula01 → Aula02 → Aula03**. Para Data Science e Big Data na Indústria, acompanhe os **PDFs 01 a 05** e use as resoluções disponíveis nas aulas 02, 03 e 05.
 
 ## Estrutura do repositório
 
@@ -26,8 +30,8 @@ DataScience-BigData/
 │   ├── Aula03/              # Consumo energético
 │   └── Aula05/              # Agrupamento com K-Means
 ├── Materia Python para Data Science/
-│   ├── Aula01/              # Anteriormente Aula06
-│   ├── Aula02/              # Anteriormente Aula07
+│   ├── Aula01/              # Análise de dados e gráficos
+│   ├── Aula02/              # Condicionais e repetição
 │   └── Aula03/              # PDF e guia de Git/VS Code
 ├── Projeto/                 # Manutenção industrial
 ├── doc/                     # Execução, organização e bases de dados
@@ -35,7 +39,7 @@ DataScience-BigData/
 └── requirements.txt         # Dependências gerais
 ```
 
-A numeração reinicia em cada disciplina. A antiga **Aula06 corresponde à Aula01 de Python** e a antiga **Aula07 corresponde à Aula02 de Python**. Os exercícios da Aula02 de Python estão separados em **15 de condicionais** e **5 de repetição**, com a numeração do PDF em cada bloco.
+A numeração reinicia em cada disciplina. A correspondência dos nomes antigos está no [histórico da organização](doc/ORGANIZACAO.md). Os exercícios da Aula02 de Python estão separados em **15 de condicionais** e **5 de repetição**, com a numeração do PDF em cada bloco.
 
 <a id="projeto-de-manutencao-industrial"></a>
 ## Projeto de manutenção industrial
@@ -62,7 +66,6 @@ O K-Means identificou três perfis. O grupo com maiores médias de horas de oper
 | Conclusões e recomendações | [Relatório em Markdown](Projeto/entregas/Etapa_6_Relatorio_Final.md) · [Relatório em notebook](Projeto/entregas/Etapa_6_Relatorio_Final.ipynb) |
 | Apresentação | [Slides em PowerPoint](Projeto/entregas/Apresentacao_Manutencao_Industrial.pptx) · [Guia de estudo](Projeto/entregas/GUIA_ESTUDO.md) · [Roteiro](Projeto/entregas/Roteiro_Apresentacao.md) |
 
-
 <a id="como-executar"></a>
 ## Como executar
 
@@ -83,6 +86,8 @@ No VS Code, abra o notebook e selecione esse ambiente como kernel. Consulte o [g
 | Python — Aula01 | Três exercícios com gráficos, notebooks e scripts. [Guia](Materia%20Python%20para%20Data%20Science/Aula01/README.md) |
 | Python — Aula02 | Os programas recebem dados pelo teclado; use ponto nos decimais. [Guia](Materia%20Python%20para%20Data%20Science/Aula02/README.md) |
 | Projeto | Ambiente próprio com as dependências de `Projeto/requirements.txt`. [Guia](Projeto/README.md) |
+
+Os scripts da Aula02 de Python usam somente a biblioteca padrão e podem ser executados sem instalar as dependências de análise de dados. Os notebooks precisam de um kernel Python com Jupyter.
 
 Ambientes virtuais locais não são enviados ao GitHub. Se um ambiente estava dentro de uma pasta movida, recrie-o no novo caminho antes de utilizá-lo.
 

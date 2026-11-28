@@ -1,12 +1,12 @@
 # Aula02 — Python para Data Science
 
-**Aluno:** Carlos Alexandre Duarte Pereira
+- **Aluno:** Carlos Alexandre Duarte Pereira
 
-**Curso:** Data Science & Big Data Aplicados na Indústria
+- **Curso:** Data Science & Big Data Aplicados na Indústria
 
-**Disciplina:** Python para Data Science
+- **Disciplina:** Python para Data Science
 
-**Professor:** Me. Daniel Vieira
+- **Professor:** Me. Daniel Vieira
 
 Resoluções dos exercícios do [PDF da aula](Aula%2002%20-%20Python%20para%20Data%20Science.pdf), revisadas em 28/11/2026.
 
@@ -74,9 +74,10 @@ Cada exercício contém enunciado, explicação curta, código e exemplo de exec
 
 ## Como executar os scripts
 
-Na pasta Aula02:
+A partir da raiz do repositório:
 
 ```powershell
+cd "Materia Python para Data Science/Aula02"
 python Exercicios/condicionais/ex01_maior_numero.py
 python Exercicios/repeticao/ex01_while_1_a_100.py
 ```

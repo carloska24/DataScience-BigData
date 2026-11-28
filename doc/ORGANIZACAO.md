@@ -24,4 +24,4 @@ Os PDFs, CSVs, imagens e entregas foram preservados. Os nomes antigos de Python 
 
 [Índice de estudos](../README.md) · [Disciplina de Python](../Materia%20Python%20para%20Data%20Science/README.md) · [Disciplina de Data Science](../Data_Science_e_Big_Data_na_Industria/README.md)
 
-A pasta antiga Aula07 pode permanecer vazia no disco enquanto estiver aberta como workspace no Windows. Ela não contém materiais e não é enviada ao GitHub.
+A antiga pasta Aula07 foi removida do disco. Os materiais estão em Materia Python para Data Science/Aula02/.

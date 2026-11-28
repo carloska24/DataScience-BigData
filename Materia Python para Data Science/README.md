@@ -1,7 +1,7 @@
 # Python para Data Science
 
-**Aluno:** Carlos Alexandre Duarte Pereira
-**Professor:** Me. Daniel Vieira
+- **Aluno:** Carlos Alexandre Duarte Pereira
+- **Professor:** Me. Daniel Vieira
 
 A numeração destas pastas segue os PDFs da disciplina.
 
