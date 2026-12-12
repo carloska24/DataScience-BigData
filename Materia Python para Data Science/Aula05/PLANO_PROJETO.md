@@ -1,6 +1,6 @@
 # Plano do Projeto Final: Dashboard de Máquinas Industriais com K-Means
 
-- **Aluno:** Carlos Alexandre Duarte Pereira
+- **Alunos:** Carlos Alexandre Duarte Pereira e Renan Rodrigues Dos Santos
 - **Disciplina:** Python para Data Science
 - **Professor:** Me. Daniel Vieira
 - **Material de referência:** [Slides da Aula 05](Aula%2005%20-%20Python%20para%20Data%20Science.pdf) · [Enunciado do projeto](Projeto%20Python%20para%20Data%20Science.pdf) · [Base de dados](maquinas_industriais_100.csv)
@@ -342,7 +342,7 @@ O README do repositório (o que o professor vai ler) vai seguir esta estrutura:
 ```markdown
 # Dashboard de Máquinas Industriais com K-Means
 
-Aluno: ...
+Alunos: ...
 Disciplina: Python para Data Science
 Professor: Me. Daniel Vieira
 
